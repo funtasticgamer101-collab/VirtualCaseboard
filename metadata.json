@@ -1,0 +1,6 @@
+{
+  "name": "Virtual Caseboard",
+  "description": "An investigative corkboard to organize evidence, create connections, and generate AI-powered insights for crimes or scams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
